@@ -1,0 +1,16 @@
+{
+  "name": "تطبيق القرآن الكريم",
+  "short_name": "القرآن الكريم",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2800/2800103.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "permissions": ["notifications", "geolocation"]
+}
